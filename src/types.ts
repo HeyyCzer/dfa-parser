@@ -1,4 +1,4 @@
-export interface LfaParams {
+export interface AfdParams {
 	alphabet: Set<string>;
 	states: Set<string>;
 	initialState: string;
@@ -6,11 +6,11 @@ export interface LfaParams {
 	transitions: Record<string, Record<string, string>>;
 }
 
-export interface NamedLfaParams extends LfaParams {
+export interface NamedAfdParams extends AfdParams {
 	name: string;
 }
 
-export interface SavedLfa {
+export interface SavedAfd {
 	name: string;
 	alphabet: string[];
 	states: string[];
